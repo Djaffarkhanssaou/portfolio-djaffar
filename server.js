@@ -29,7 +29,7 @@ const profile = {
   cv: '/files/CV_Djaffar_Khanssaou.pdf',
   tagline: "Je conçois et déploie des applications web, mobiles et desktop sûres, à l'épreuve du temps.",
   summary:
-    "Développeuse Full Stack et DevOps, étudiante en Master 2 Télécommunications & Réseaux (option Cybersécurité & DevOps) à l'EC2LT de Dakar, avec plus de 5 ans d'expérience dans la conception, le développement et le déploiement d'applications web, mobiles et desktop performantes et sécurisées. Passionnée par les technologies innovantes, avec une solide expertise dans le déploiement d'applications en environnement cloud et sur serveurs dédiés.",
+    "Développeuse Full Stack et DevOps, étudiante en Master 2 Télécommunications & Réseaux (option Cybersécurité & DevOps) à l'EC2LT de Dakar, avec plus de 5 ans d'expérience dans la conception, le développement et le déploiement d'applications web, mobiles et desktop performantes et sécurisées. Côté DevOps : conteneurs Docker, intégration et déploiement continus avec GitHub Actions, mise en ligne sur Render et Vercel, et sécurité intégrée au cycle de développement (OWASP, analyse de code, validation humaine des actions sensibles). Passionnée par les technologies innovantes, avec une solide expertise dans le déploiement d'applications en environnement cloud et sur serveurs dédiés.",
   photo: '/images/profile.jpg',
 
   stats: [
@@ -118,9 +118,22 @@ const profile = {
     },
     {
       code: '02',
+      title: 'Assistant IA de productivité DevOps — Serveur MCP (projet de Master 1, équipe de 5)',
+      links: [
+        { label: 'Voir sur GitHub', url: 'https://github.com/Djaffarkhanssaou/mcp-devops-assistant' },
+      ],
+      stack: ['Python', 'FastMCP', 'Docker', 'GitHub Actions', 'Keycloak', 'Semgrep', 'Ollama', 'Flask'],
+      points: [
+        "Serveur MCP (Model Context Protocol) qui accompagne le cycle DevOps : Git, CI/CD, qualité, sécurité et déploiement Docker",
+        "19 outils : statut et relance des pipelines GitHub Actions, état et logs des conteneurs, retour arrière, tests et couverture, scan Semgrep et audit des dépendances",
+        "Sécurité : validation humaine obligatoire des actions sensibles, détection des injections de prompt, rôles Keycloak (JWT), journal d'audit",
+        "Projet transversal EC2LT réalisé en équipe de 5 : rapport, démonstration et soutenance devant un jury",
+      ],
+    },
+    {
+      code: '03',
       title: 'Maarifa — Jeu-quiz sur les Comores (en cours)',
       links: [
-        { label: 'API en ligne (Render)', url: 'https://maarifa-api-w0ye.onrender.com/' },
         { label: 'GitHub — API Laravel', url: 'https://github.com/Djaffarkhanssaou/maarifa-api' },
         { label: 'GitHub — Application Flutter', url: 'https://github.com/Djaffarkhanssaou/maarifa-quiz-app' },
       ],
@@ -133,7 +146,7 @@ const profile = {
       ],
     },
     {
-      code: '03',
+      code: '04',
       title: 'MATAMANI — Gestion de restaurant en temps réel',
       links: [
         { label: 'Voir la plateforme', url: 'https://matamani.vercel.app/' },
@@ -147,7 +160,7 @@ const profile = {
       ],
     },
     {
-      code: '04',
+      code: '05',
       title: 'AlerteApp — Alertes sécurité locale',
       link: 'https://github.com/Djaffarkhanssaou/AlerteApp-mobile',
       stack: ['React Native CLI', 'TypeScript', 'Laravel API REST', 'PostgreSQL'],
@@ -158,7 +171,7 @@ const profile = {
       ],
     },
     {
-      code: '05',
+      code: '06',
       title: 'Terra Nova — Plateforme numérique de la ville',
       link: 'https://github.com/Djaffarkhanssaou/WebCup-2026',
       stack: ['Node.js', 'MySQL', 'Multilingue FR/EN/AR'],
@@ -170,7 +183,7 @@ const profile = {
       ],
     },
     {
-      code: '06',
+      code: '07',
       title: 'SuperA — Gestion des matériaux de construction',
       link: 'https://github.com/Djaffarkhanssaou/SuperA',
       stack: ['Java', 'SQLite'],
@@ -180,7 +193,7 @@ const profile = {
       ],
     },
     {
-      code: '07',
+      code: '08',
       title: 'Commande en ligne — Restauration',
       link: null,
       stack: ['Flutter / Dart', 'Laravel API REST', 'Node.js', 'PostgreSQL'],
@@ -192,7 +205,7 @@ const profile = {
       ],
     },
     {
-      code: '08',
+      code: '09',
       title: 'Wunono Docta — Télémédecine',
       link: 'https://wunonodocta.com/',
       stack: ['Télémédecine', 'Mobile', 'API REST'],
@@ -204,7 +217,7 @@ const profile = {
       ],
     },
     {
-      code: '09',
+      code: '10',
       title: 'Mise en relation Artisans & Clients',
       link: null,
       stack: ['Web', 'Mobile', 'Full Stack'],
@@ -215,7 +228,7 @@ const profile = {
       ],
     },
     {
-      code: '10',
+      code: '11',
       title: 'Plateforme Niveshe',
       link: 'https://niveshe.sahilkom.com/',
       stack: ['Backend', 'Frontend', 'Déploiement'],
@@ -226,7 +239,7 @@ const profile = {
       ],
     },
     {
-      code: '11',
+      code: '12',
       title: 'Facturation — AGP Assurances',
       link: 'https://facturation.agpassurances.com/',
       stack: ['Laravel', 'React', 'PostgreSQL'],
@@ -237,7 +250,7 @@ const profile = {
       ],
     },
     {
-      code: '12',
+      code: '13',
       title: 'Rendez-vous médical — Cabinet MEDCOM',
       link: 'https://medcom.km/',
       stack: ['HTML/CSS', 'Bootstrap', 'MySQL'],
@@ -248,7 +261,7 @@ const profile = {
       ],
     },
     {
-      code: '13',
+      code: '14',
       title: 'E-commerce mobile & web (projet de fin de cycle 2023-2024)',
       link: null,
       stack: ['Flutter', 'PHP', 'Node.js', 'Bootstrap', 'MySQL'],
@@ -275,9 +288,9 @@ const profile = {
     { group: 'Virtualisation', items: ['Docker', 'VirtualBox', 'Hyper-V'] },
     { group: 'Réseaux & services', items: ['TCP/IP', 'LAN', 'WAN', 'VPN', 'DNS', 'DHCP', 'VLAN', 'Windows Server', 'SAMBA'] },
     { group: 'Téléphonie IP', items: ['Asterisk', 'Cisco'] },
-    { group: 'Sécurité & test', items: ['OWASP ZAP', 'Nmap', 'XAMPP', 'WAMP Server'] },
+    { group: 'Sécurité & test', items: ['OWASP ZAP', 'Nmap', 'Semgrep', 'pytest', 'XAMPP', 'WAMP Server'] },
     { group: 'Collaboration', items: ['Git', 'GitHub'] },
-    { group: 'DevOps / Déploiement', items: ['Docker', 'Kubernetes', 'Render', 'Vercel'] },
+    { group: 'DevOps / Déploiement', items: ['Docker', 'Docker Compose', 'GitHub Actions (CI/CD)', 'Kubernetes', 'Render', 'Vercel'] },
     { group: 'Design & bureautique', items: ['Figma', 'Canva', 'PostMyWall', 'Adobe Photoshop', 'MS Project', 'MS Office'] },
     { group: 'Environnements de dev', items: ['Sublime Text', 'VS Code', 'Xcode', 'Android Studio'] },
   ],
