@@ -20,7 +20,7 @@ const resend = new Resend(process.env.RESEND_API_KEY || 're_placeholder');
 // Pour mettre à jour le contenu du site, il suffit de modifier cet objet.
 const profile = {
   name: 'Djaffar Khanssaou',
-  role: 'Développeuse Full Stack — Web, Mobile & Desktop',
+  role: 'Développeuse Full Stack & DevOps — Web, Mobile & Desktop',
   location: 'Dakar, Sénégal',
   email: 'ineskhanssaou2019@gmail.com',
   phone: '+221 71 116 03 86',
@@ -29,7 +29,7 @@ const profile = {
   cv: '/files/CV_Djaffar_Khanssaou.pdf',
   tagline: "Je conçois et déploie des applications web, mobiles et desktop sûres, à l'épreuve du temps.",
   summary:
-    "Développeuse Full Stack titulaire d'un Master 1 Télécommunications & Réseaux (option Cybersécurité & DevOps), avec plus de 5 ans d'expérience dans la conception, le développement et le déploiement d'applications web, mobiles et desktop performantes et sécurisées. Passionnée par les technologies innovantes, avec une solide expertise dans le déploiement d'applications en environnement cloud et sur serveurs dédiés.",
+    "Développeuse Full Stack et DevOps, étudiante en Master 2 Télécommunications & Réseaux (option Cybersécurité & DevOps) à l'EC2LT de Dakar, avec plus de 5 ans d'expérience dans la conception, le développement et le déploiement d'applications web, mobiles et desktop performantes et sécurisées. Passionnée par les technologies innovantes, avec une solide expertise dans le déploiement d'applications en environnement cloud et sur serveurs dédiés.",
   photo: '/images/profile.jpg',
 
   stats: [
@@ -105,16 +105,49 @@ const profile = {
     {
       code: '01',
       title: 'INIS Smart Farm — Plateforme de gestion avicole',
-      stack: ['React.js', 'Tailwind CSS', 'Node.js', 'PostgreSQL'],
+      links: [
+        { label: 'Voir la plateforme', url: 'https://kewere-client.onrender.com/' },
+      ],
+      stack: ['React.js', 'Tailwind CSS', 'Node.js', 'Express.js', 'PostgreSQL'],
       points: [
         "Plateforme web de suivi à distance d'exploitations avicoles, réalisée en contrat de prestation à distance",
-        "Interface moderne et responsive avec React.js et Tailwind CSS",
-        "Architecture Frontend React.js / API REST Node.js / base de données PostgreSQL",
-        "Optimisation de l'interface et de l'expérience utilisateur sur différents supports",
+        "Suivi par ferme, bâtiment et cycle (température, mortalité), statistiques, alertes par e-mail et centre de notifications",
+        "Espaces par rôle : propriétaire, administrateur, vendeur",
+        "Architecture Frontend React.js / API REST Node.js / base de données PostgreSQL, mise en ligne sur Render",
       ],
     },
     {
       code: '02',
+      title: 'Maarifa — Jeu-quiz sur les Comores (en cours)',
+      links: [
+        { label: 'API en ligne (Render)', url: 'https://maarifa-api-w0ye.onrender.com/' },
+        { label: 'GitHub — API Laravel', url: 'https://github.com/Djaffarkhanssaou/maarifa-api' },
+        { label: 'GitHub — Application Flutter', url: 'https://github.com/Djaffarkhanssaou/maarifa-quiz-app' },
+      ],
+      stack: ['Flutter / Dart', 'Laravel 11', 'Sanctum', 'React (administration)', 'Docker', 'Render'],
+      points: [
+        "Jeu-quiz mobile pour apprendre l'histoire, la géographie et la culture des Comores, avec une explication après chaque réponse",
+        "Quiz par catégorie et par niveau, défi du jour, XP, niveaux, badges et classements",
+        "API Laravel : comptes, progression, classements, tournois et duels à distance ; administration en React",
+        "Projet en cours de développement, publication sur le Play Store en préparation",
+      ],
+    },
+    {
+      code: '03',
+      title: 'MATAMANI — Gestion de restaurant en temps réel',
+      links: [
+        { label: 'Voir la plateforme', url: 'https://matamani.vercel.app/' },
+        { label: 'GitHub — Espace web', url: 'https://github.com/Djaffarkhanssaou/web-matamani' },
+      ],
+      stack: ['Node.js', 'Express', 'EJS', 'PostgreSQL', 'WebSocket', 'Vercel'],
+      points: [
+        "Plateforme de gestion de restaurant au Sénégal : commandes sur place, livraisons, réservations et équipe depuis un seul tableau de bord",
+        "Alerte instantanée à chaque nouvelle commande, transmission aux serveurs et suivi des livreurs",
+        "Espace web des restaurants et de l'administration, relié à une API REST et temps réel",
+      ],
+    },
+    {
+      code: '04',
       title: 'AlerteApp — Alertes sécurité locale',
       link: 'https://github.com/Djaffarkhanssaou/AlerteApp-mobile',
       stack: ['React Native CLI', 'TypeScript', 'Laravel API REST', 'PostgreSQL'],
@@ -125,7 +158,7 @@ const profile = {
       ],
     },
     {
-      code: '03',
+      code: '05',
       title: 'Terra Nova — Plateforme numérique de la ville',
       link: 'https://github.com/Djaffarkhanssaou/WebCup-2026',
       stack: ['Node.js', 'MySQL', 'Multilingue FR/EN/AR'],
@@ -137,7 +170,7 @@ const profile = {
       ],
     },
     {
-      code: '04',
+      code: '06',
       title: 'SuperA — Gestion des matériaux de construction',
       link: 'https://github.com/Djaffarkhanssaou/SuperA',
       stack: ['Java', 'SQLite'],
@@ -147,7 +180,7 @@ const profile = {
       ],
     },
     {
-      code: '05',
+      code: '07',
       title: 'Commande en ligne — Restauration',
       link: null,
       stack: ['Flutter / Dart', 'Laravel API REST', 'Node.js', 'PostgreSQL'],
@@ -159,19 +192,7 @@ const profile = {
       ],
     },
     {
-      code: '06',
-      title: 'Maarifa Quiz',
-      link: null,
-      stack: ['Flutter', 'Dart'],
-      points: [
-        "Application de jeu-quiz pour apprendre la culture et l'histoire des Comores",
-        "Questions à choix multiples organisées par thèmes et niveaux de difficulté",
-        "Système de score pour suivre sa progression",
-        "Actuellement en phase de test sur le Play Store",
-      ],
-    },
-    {
-      code: '07',
+      code: '08',
       title: 'Wunono Docta — Télémédecine',
       link: 'https://wunonodocta.com/',
       stack: ['Télémédecine', 'Mobile', 'API REST'],
@@ -183,7 +204,7 @@ const profile = {
       ],
     },
     {
-      code: '08',
+      code: '09',
       title: 'Mise en relation Artisans & Clients',
       link: null,
       stack: ['Web', 'Mobile', 'Full Stack'],
@@ -194,7 +215,7 @@ const profile = {
       ],
     },
     {
-      code: '09',
+      code: '10',
       title: 'Plateforme Niveshe',
       link: 'https://niveshe.sahilkom.com/',
       stack: ['Backend', 'Frontend', 'Déploiement'],
@@ -205,7 +226,7 @@ const profile = {
       ],
     },
     {
-      code: '10',
+      code: '11',
       title: 'Facturation — AGP Assurances',
       link: 'https://facturation.agpassurances.com/',
       stack: ['Laravel', 'React', 'PostgreSQL'],
@@ -216,7 +237,7 @@ const profile = {
       ],
     },
     {
-      code: '11',
+      code: '12',
       title: 'Rendez-vous médical — Cabinet MEDCOM',
       link: 'https://medcom.km/',
       stack: ['HTML/CSS', 'Bootstrap', 'MySQL'],
@@ -227,7 +248,7 @@ const profile = {
       ],
     },
     {
-      code: '12',
+      code: '13',
       title: 'E-commerce mobile & web (projet de fin de cycle 2023-2024)',
       link: null,
       stack: ['Flutter', 'PHP', 'Node.js', 'Bootstrap', 'MySQL'],
@@ -247,7 +268,7 @@ const profile = {
     { group: 'Desktop', items: ['Java'] },
     { group: 'Frameworks back', items: ['Express.js', 'Symfony', 'Laravel'] },
     { group: 'Mobile', items: ['React Native (CLI & Expo)', 'Flutter/Dart'] },
-    { group: 'Temps réel', items: ['Socket.io'] },
+    { group: 'Temps réel', items: ['Socket.io', 'WebSocket'] },
     { group: 'Bases de données', items: ['MySQL', 'PostgreSQL', 'SQLite', 'SQL avancé', 'MongoDB', 'Cassandra', 'LDAP', 'Firebase'] },
     { group: 'API & sécurité web', items: ['API REST', 'OWASP', 'JWT'] },
     { group: "Systèmes d'exploitation", items: ['Windows', 'macOS', 'Unix (Ubuntu, Kali Linux)'] },
@@ -256,12 +277,17 @@ const profile = {
     { group: 'Téléphonie IP', items: ['Asterisk', 'Cisco'] },
     { group: 'Sécurité & test', items: ['OWASP ZAP', 'Nmap', 'XAMPP', 'WAMP Server'] },
     { group: 'Collaboration', items: ['Git', 'GitHub'] },
-    { group: 'DevOps / Déploiement', items: ['Docker', 'Kubernetes'] },
+    { group: 'DevOps / Déploiement', items: ['Docker', 'Kubernetes', 'Render', 'Vercel'] },
     { group: 'Design & bureautique', items: ['Figma', 'Canva', 'PostMyWall', 'Adobe Photoshop', 'MS Project', 'MS Office'] },
     { group: 'Environnements de dev', items: ['Sublime Text', 'VS Code', 'Xcode', 'Android Studio'] },
   ],
 
   education: [
+    {
+      title: 'Master 2 — Télécommunications & Réseaux (option Cybersécurité & DevOps)',
+      period: 'En cours',
+      org: 'École Centrale des Logiciels Libres et de Télécommunications (EC2LT), Dakar',
+    },
     {
       title: 'Master 1 — Télécommunications & Réseaux (option Cybersécurité & DevOps)',
       period: 'Validé',
@@ -270,7 +296,7 @@ const profile = {
     {
       title: "Licence — Administration et sécurité des systèmes d'information",
       period: '2022 — 2023',
-      org: "Université des Comores — Mémoire : « Proposition d'une application mobile de e-commerce »",
+      org: "IUT (Institut universitaire de technologie) des Comores — Mémoire : « Proposition d'une application mobile de e-commerce »",
     },
     {
       title: 'Baccalauréat',
