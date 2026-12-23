@@ -40,9 +40,9 @@ const profile = {
 
   experience: [
     {
-      role: 'Développeuse Full Stack — Mission à distance',
-      period: '4 mois — 2026',
-      org: "K'Mdeu Farms — Cameroun",
+      role: 'Développeuse Full Stack — Contrat de prestation à distance',
+      period: 'Juin 2026 — Décembre 2026',
+      org: 'INIS Smart Farm — Plateforme de gestion avicole',
       points: [
         "Analyse des besoins et conception d'une solution web adaptée aux activités de l'entreprise",
         "Conception et développement d'un site web avec React.js pour l'interface utilisateur",
@@ -54,8 +54,8 @@ const profile = {
       ],
     },
     {
-      role: 'Stagiaire Développeuse Mobile & Full Stack',
-      period: 'Janvier 2026 — Mai 2026',
+      role: 'Stagiaire Développeuse Full Stack Web & Mobile',
+      period: 'Février 2026 — Avril 2026',
       org: 'ASV-Sénégal — Liberté 6, Dakar, Sénégal',
       points: [
         "Analyse des besoins fonctionnels et conception de solutions mobiles adaptées aux utilisateurs",
@@ -104,11 +104,10 @@ const profile = {
   projects: [
     {
       code: '01',
-      title: "K'MDEU FARMS SARL — Plateforme web",
-      link: 'https://www.kamadeu.com',
+      title: 'INIS Smart Farm — Plateforme de gestion avicole',
       stack: ['React.js', 'Tailwind CSS', 'Node.js', 'PostgreSQL'],
       points: [
-        "Plateforme web professionnelle réalisée à distance pour une entreprise au Cameroun (en cours de développement)",
+        "Plateforme web de suivi à distance d'exploitations avicoles, réalisée en contrat de prestation à distance",
         "Interface moderne et responsive avec React.js et Tailwind CSS",
         "Architecture Frontend React.js / API REST Node.js / base de données PostgreSQL",
         "Optimisation de l'interface et de l'expérience utilisateur sur différents supports",
