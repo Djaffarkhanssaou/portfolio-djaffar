@@ -41,7 +41,7 @@ const profile = {
   experience: [
     {
       role: 'Développeuse Full Stack — Contrat de prestation à distance',
-      period: 'Juin 2026 — Décembre 2026',
+      period: 'Avril 2026 — Décembre 2026',
       org: 'INIS Smart Farm — Plateforme de gestion avicole',
       points: [
         "Analyse des besoins et conception d'une solution web adaptée aux activités de l'entreprise",
